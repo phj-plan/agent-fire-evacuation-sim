@@ -1,3 +1,4 @@
+from pathlib import Path
 import csv, json, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -6,7 +7,7 @@ from fire_sim import *
 
 plt.rcParams["font.family"] = "Noto Sans CJK JP"
 plt.rcParams["axes.unicode_minus"] = False
-OUT = "/home/claude/fire/out/"
+OUT = str(Path(__file__).parent / "out") + "/"
 import os; os.makedirs(OUT, exist_ok=True)
 
 g, rooms = build_floor()

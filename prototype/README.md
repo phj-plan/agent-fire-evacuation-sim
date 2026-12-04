@@ -5,3 +5,5 @@
 - `fire_sim.py` — 가상 층 격자에서 t² 화재·연기 확산, ASET 지도 계산
 - `run_report.py` — 시나리오 실행 후 그림·CSV 생성
 - `fig1~3*.png`, `scenario_result.csv` — 실행 결과
+
+실행: prototype 폴더에서 `python run_report.py` → 결과는 `prototype/out/`

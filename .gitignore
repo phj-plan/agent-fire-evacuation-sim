@@ -4,3 +4,4 @@ __pycache__/
 output/
 runs/
 .DS_Store
+prototype/out/
