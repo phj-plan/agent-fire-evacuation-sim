@@ -1,0 +1,1 @@
+{"version":"1.0","scenario_id":"SAMPLE","day":"TUE","clock":"10:20","ignition":{"floor":1,"cell":[5,42]},"fire_growth":"fast","duration_s":900,"reaction_delay_s":120,"exit_strategy":"shortest","fixed_exit_id":null,"seed":42}
