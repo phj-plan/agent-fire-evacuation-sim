@@ -2,6 +2,8 @@
 
 > 에이전트 기반 화재 대피 시뮬레이션에서 **불과 연기가 언제 어디까지 퍼지는지(fire.py)**, 그리고 **사람이 그 전에 빠져나갔는지(judge.py)** 를 계산하는 모듈
 
+*A fire spread and survival judgment module for an agent-based fire evacuation simulator — it builds a cell-wise ASET map from a t² fire and cellular-automata smoke spread, and judges an evacuee as surviving only if every cell on the route is reached before its ASET.*
+
 📄 **2026 한국정보기술학회 추계종합학술대회 논문 발표 (2026.11.26.)** — 「에이전트 기반 화재 대피 시뮬레이션을 위한 화재 확산 및 생존 판정 모듈 개발 연구」 · [📑 논문 PDF](docs/paper/fire-spread-survival-judgment-module.pdf)
 
 > 논문은 프로젝트 중간 성과이며, 논문 이후에도 12월까지 모델을 확장했습니다.
@@ -28,6 +30,24 @@
 | 🚶 사람 이동 · 🧑‍🤝‍🧑 군중 | 출구 경로, 병목·혼잡 | 팀원 B | 빈 틀만 |
 
 ---
+
+## 🔀 전체 흐름
+
+```mermaid
+flowchart LR
+    S["🏢 공간 표현<br/>space"] --> P["👥 사람 생성<br/>people"]
+    S --> F
+    P --> R
+    F["🔥 재난 확산<br/>fire.py<br/>ASET 지도"] --> R["🚶 경로 계획<br/>movement"]
+    R --> C["🧑‍🤝‍🧑 군중 이동<br/>crowd<br/>trajectory"]
+    C --> J["⚖️ 생존 판정<br/>judge.py"]
+    F --> J
+    J --> O["📊 result.json<br/>생존율 · 최대 RSET"]
+    classDef mine fill:#eb6834,color:#fff,stroke:#b84a1f
+    class F,J,O mine
+```
+
+주황색이 직접 만든 부분입니다. `main.py`가 이 순서로 각 모듈을 실행하고, 단계마다 `validate.py`로 JSON 규격을 검사합니다. 팀원 모듈이 없으면 그 단계는 샘플 데이터로 대신합니다.
 
 ## 🔥 내가 만든 것
 
