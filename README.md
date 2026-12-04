@@ -118,6 +118,14 @@ flowchart LR
 
 <img src="docs/figures/integrated_run_examples.png" width="800">
 
+**실제 시뮬레이션 화면** — 최종 통합본(군중 모듈 v0.5), 2층 206호 발화 · 화 13:20 · 생존 87.8% (768/875)
+
+| t = 150 s | t = 300 s | t = 450 s |
+|:---:|:---:|:---:|
+| <img src="docs/figures/viewer_2f_206_t150.png" width="260"> | <img src="docs/figures/viewer_2f_206_t300.png" width="260"> | <img src="docs/figures/viewer_2f_206_t450.png" width="260"> |
+
+> 2층 화면. 발화 지점(206호) 주변의 회색·검은 칸이 연기, 파란 선이 이동 경로입니다. 3D 뷰어는 팀원 A가 만들었고, 화면에 보이는 연기·화염과 생존 판정은 이 모듈(fire.py·judge.py)의 결과입니다.
+
 | λ 민감도 | 층별 연기 확산 (206호) | 발화점 3곳 비교 |
 |:---:|:---:|:---:|
 | <img src="docs/figures/lambda_sensitivity.png" width="260"> | <img src="docs/figures/smoke_by_floor_206.png" width="260"> | <img src="docs/figures/vertical_compare_3ignitions.png" width="260"> |
