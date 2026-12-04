@@ -114,6 +114,10 @@ flowchart LR
 > 출처: 1204 프로젝트 보고서 4장 v1.1. 팀 통합 환경에서 얻은 값이라 이 저장소만으로는 재현할 수 없습니다(팀원 모듈·실제 데이터 없음).
 > 위 수치는 팀원 군중 모듈 v0.4 기준입니다. 최종 통합본(군중 모듈 v0.5)에서는 206호 87.8%(768/875, 최대 RSET 517 s), 지하1층 식당 87.3%(193/221)입니다.
 
+**통합 실행 예시** — 발화점 3곳의 판정 결과 화면
+
+<img src="docs/figures/integrated_run_examples.png" width="800">
+
 | λ 민감도 | 층별 연기 확산 (206호) | 발화점 3곳 비교 |
 |:---:|:---:|:---:|
 | <img src="docs/figures/lambda_sensitivity.png" width="260"> | <img src="docs/figures/smoke_by_floor_206.png" width="260"> | <img src="docs/figures/vertical_compare_3ignitions.png" width="260"> |
